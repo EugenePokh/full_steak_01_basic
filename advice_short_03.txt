@@ -1,0 +1,15 @@
+Занятие 3
+2.6.8. Установка первоначальных зависимостей
+npm install @react-navigation/native @react-navigation/native-stack (для работы навигации (переключения между экранами в проекте)
+npm install @react-native-async-storage/async-storage (для сохранения состояния)
+npm install expo
+
+2.6.9. Создание экрана лоигна и пароля
+2.6.10. Создание экрана меню
+2.6.11. Сохранение на git первой версии
+git init //инициализация git
+git remote add origin https://github.com/(...).git  //подключение к созданному на https://github.com/ репозитории
+git branch -M main //подключение к ветке main
+git add . //добавление файлов в проект
+git commit -m "First commit" //созданеи коммита
+git push origin main //отправка данных в репозиторий
